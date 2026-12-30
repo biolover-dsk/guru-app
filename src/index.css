@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  background: #f8f7fc;
+  color: #1e1b2e;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Fabric wraps the canvas in .canvas-container; keep it block-level
+   so the scaled stage measures correctly. */
+.canvas-container {
+  display: block;
+}
+
+html, body { overscroll-behavior: none; }
+body { padding-bottom: env(safe-area-inset-bottom); }
+.canvas-container, .canvas-container canvas { touch-action: none; }
